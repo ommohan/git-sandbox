@@ -1,1 +1,5 @@
+
 Line 1 updates: Master changes its mind again
+
+Line 1: this is conflict of my newenv
+
